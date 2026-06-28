@@ -18,8 +18,6 @@ No-shows are a significant operational and financial problem in healthcare world
 - One study estimated losses of about **$7 million** from **67,000** missed appointments.
 - National systems such as the **Mawid** appointment platform are actively used to manage and reduce no-shows, aligned with the **Vision 2030** healthcare transformation.
 
-> *The dataset used here is from Brazil (publicly available, real, row-level), since detailed Saudi appointment records are held within institutions and are not publicly downloadable. The modeling approach and insights are directly transferable to the Saudi healthcare context.*
-> *(Add source links for the figures above.)*
 
 ## 📊 Dataset
 
